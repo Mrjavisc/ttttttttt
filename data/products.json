@@ -1,0 +1,5 @@
+[
+  { "id": "vc-10", "name": "Tarjeta Virtual S/10", "price": 10.0, "description": "Tarjeta prepago virtual por S/10" },
+  { "id": "vc-25", "name": "Tarjeta Virtual S/25", "price": 25.0, "description": "Tarjeta prepago virtual por S/25" },
+  { "id": "vc-50", "name": "Tarjeta Virtual S/50", "price": 50.0, "description": "Tarjeta prepago virtual por S/50" }
+]

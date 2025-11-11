@@ -1,0 +1,22 @@
+{
+  "name": "virtual-cards-shop",
+  "version": "1.0.0",
+  "description": "Tienda de tarjetas virtuales con login, carrito, y pasarelas de pago (Mercado Pago y Yape simulado).",
+  "main": "server.js",
+  "scripts": {
+    "dev": "nodemon server.js",
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-session": "^1.17.3",
+    "mercadopago": "^1.5.20",
+    "nodemailer": "^6.9.14",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
